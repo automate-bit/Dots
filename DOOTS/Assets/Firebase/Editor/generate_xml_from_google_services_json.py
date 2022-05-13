@@ -33,6 +33,8 @@ from xml.etree import ElementTree
 if platform.system().lower() == 'windows':
   import ctypes.wintypes  # pylint: disable=g-import-not-at-top
 
+import utils.transport
+import utils.session
 # Map Python 2's unicode method to encode a string as bytes in python 3.
 try:
   unicode('')  # See whether unicode class is available (Python < 3)
